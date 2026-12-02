@@ -1,0 +1,11 @@
+services:
+  convertx:
+    image: c4illin/convertx:v0.20.0
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      - PUID=1000
+      - PGID=1000
+    volumes:
+      - ./app-data:/app/data
